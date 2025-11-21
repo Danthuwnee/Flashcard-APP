@@ -1,0 +1,43 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Cài đặt trộn thứ tự từ -->
+    <Switch
+        android:id="@+id/switch_shuffle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trộn thứ tự từ" />
+
+    <!-- Cài đặt tự động phát âm -->
+    <Switch
+        android:id="@+id/switch_auto_speak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tự động phát âm" />
+
+    <!-- Cài đặt đổi ngôn ngữ mặt trước -->
+    <Switch
+        android:id="@+id/switch_swap_languages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đổi vị trí ngôn ngữ" />
+
+    <!-- Học tất cả hoặc chỉ học từ đánh dấu sao -->
+    <Switch
+        android:id="@+id/switch_starred"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chỉ học từ được đánh dấu sao" />
+
+    <!-- Nút lưu cài đặt -->
+    <Button
+        android:id="@+id/btn_save_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bắt đầu học"
+        android:layout_marginTop="16dp" />
+</LinearLayout>

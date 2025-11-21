@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Close button (back) in top-left corner -->
+        <ImageView
+            android:id="@+id/close_button"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="start|top"
+            android:src="@drawable/ic_back"
+            android:contentDescription="Close"/>
+
+        <!-- Title Text -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:text="Cài đặt trắc nghiệm"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium" />
+
+        <!-- Number of questions section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/question_count_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Số câu hỏi (tối đa 40)"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+            <NumberPicker
+                android:id="@+id/question_count_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="20"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Switch to show questions in English -->
+        <Switch
+            android:id="@+id/switch_show_in_english"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hiển thị câu hỏi bằng tiếng Anh"
+            android:textSize="16sp"
+            android:thumbTint="#007BFF"
+            android:trackTint="#CCCCCC"
+            android:layout_marginTop="16dp" />
+
+        <!-- Switch to show questions in Vietnamese -->
+        <Switch
+            android:id="@+id/switch_show_in_vietnamese"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hiển thị câu hỏi bằng tiếng Việt"
+            android:textSize="16sp"
+            android:thumbTint="#007BFF"
+            android:trackTint="#CCCCCC"
+            android:layout_marginTop="16dp" />
+
+        <!-- Start test button -->
+        <Button
+            android:id="@+id/start_test_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Bắt đầu trắc nghiệm"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#007BFF" />
+
+    </LinearLayout>
+</ScrollView>

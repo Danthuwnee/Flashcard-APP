@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/bluelight"/>  <!-- Màu nền của CardView, có thể thay đổi -->
+    <corners android:radius="10dp"/>  <!-- Đặt bán kính góc cho CardView -->
+    <stroke android:color="@color/grayy" android:width="5dp"/>  <!-- Màu viền và độ dày của viền -->
+</shape>

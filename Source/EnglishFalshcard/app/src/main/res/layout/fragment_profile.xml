@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".Ui.settings.Setting">
+    <TextView
+        android:background="@drawable/head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:text="Thông tin cá nhân"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="28dp"
+        android:textStyle="bold"/>
+    <FrameLayout
+        android:layout_margin="20sp"
+        android:layout_width="160sp"
+        android:layout_height="160sp"
+        android:background="@drawable/circle_background"
+        android:layout_gravity="center">
+        <androidx.cardview.widget.CardView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            app:cardCornerRadius="75dp"
+            app:cardElevation="0dp"
+            android:clipChildren="true"
+            android:clipToPadding="true">
+            <!-- ImageView chính -->
+            <ImageView
+                android:id="@+id/imageViewProfilePicture"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/logo" />
+        </androidx.cardview.widget.CardView>
+<!--        <ImageView-->
+<!--            android:id="@+id/buttonSelectProfilePicture"-->
+<!--            android:layout_width="50dp"-->
+<!--            android:layout_height="50dp"-->
+<!--            android:layout_gravity="bottom|end"-->
+<!--            android:layout_marginTop="-20dp"-->
+<!--            android:padding="8dp"-->
+<!--            android:src="@drawable/pen"/>-->
+        <!-- Icon cây bút -->
+    </FrameLayout>
+    <ProgressBar
+        android:id="@+id/profileProgressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+    <TextView
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtNameprofile"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/txtUsernameprofilegmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text=""
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:textSize="17sp" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/yoursettings"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        android:text="Your settings"
+        android:textSize="20dp"
+        android:textAllCaps="false"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/custom_shape1"
+        android:textColor="@color/black"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="60dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/Achie"
+                android:text="Achievements"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_marginLeft="150dp"
+                android:layout_marginTop="60dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/viewallachi"
+                android:text="View all"
+                android:textColor="@color/blue"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <GridLayout
+                android:layout_marginTop="30sp"
+                android:id="@+id/gridLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+                    <!-- ImageView chính -->
+                    <ImageView
+                        android:layout_width="90sp"
+                        android:layout_height="90sp"
+                        android:layout_marginLeft="40sp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/one"/>
+                <ImageView
+                        android:layout_marginLeft="30sp"
+                        android:layout_width="90sp"
+                        android:layout_height="90sp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/two" />
+                    <!-- ImageView chính -->
+                    <ImageView
+                        android:layout_width="90sp"
+                        android:layout_height="90sp"
+                        android:scaleType="centerCrop"
+                        android:layout_marginLeft="30sp"
+                        android:src="@drawable/three" />
+        </GridLayout>
+    </ScrollView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+        <TextView
+            android:id="@+id/demhang1"
+            android:layout_width="50sp"
+            android:layout_height="50sp"
+            android:layout_marginLeft="60sp"
+            android:layout_marginTop="20sp"
+            android:background="@drawable/head"
+            android:scaleType="centerCrop"
+            android:text="1"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/diemhang2"
+            android:layout_width="50sp"
+            android:layout_height="50sp"
+            android:layout_marginLeft="70sp"
+            android:layout_marginTop="20sp"
+            android:background="@drawable/head"
+            android:scaleType="centerCrop"
+            android:text="1"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+            <TextView
+                android:id="@+id/diemhang3"
+                android:layout_width="50sp"
+                android:layout_height="50sp"
+                android:layout_marginLeft="70sp"
+                android:layout_marginTop="20sp"
+                android:background="@drawable/head"
+                android:scaleType="centerCrop"
+                android:text="1"
+                android:textAlignment="center"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

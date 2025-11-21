@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bluelight"
+        android:padding="5sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="5sp"
+        android:elevation="4sp"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_marginLeft="20sp"
+                android:layout_width="60sp"
+                android:layout_height="60sp"
+                android:src="@drawable/folder3"/>
+            <TextView
+                android:id="@+id/folderName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Folder Name"
+                android:layout_margin="10sp"
+                android:textColor="@color/black"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginRight="20sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+        <ImageView
+            android:id="@+id/btnEdit"
+            android:layout_width="40sp"
+            android:layout_height="40sp"
+            android:layout_marginLeft="55sp"
+            android:layout_marginRight="10sp"
+            android:background="@drawable/circle_background"
+            android:src="@drawable/pen"/>
+        <ImageView
+            android:id="@+id/btnDelete"
+            android:layout_width="40sp"
+            android:layout_height="40sp"
+            android:src="@drawable/thungrat"/>
+        </LinearLayout>
+</LinearLayout>
+</LinearLayout>

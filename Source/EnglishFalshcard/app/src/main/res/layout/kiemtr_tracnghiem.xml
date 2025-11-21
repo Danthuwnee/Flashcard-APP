@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/close_button"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="start|top"
+        android:src="@drawable/ic_back"
+        android:contentDescription="Close"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Câu hỏi"
+            android:textSize="20sp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Số thứ tự câu hỏi (countanswer) -->
+        <TextView
+            android:id="@+id/countanswer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textSize="20sp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/questionTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đây là câu hỏi trắc nghiệm?"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Nhóm các lựa chọn trắc nghiệm -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <!-- Lựa chọn A (Button) -->
+        <Button
+            android:id="@+id/answerA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A. Lựa chọn A"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:backgroundTint="@color/blue"
+            android:layout_margin="8dp"
+            android:onClick="onOptionClicked" />
+
+        <!-- Lựa chọn B (Button) -->
+        <Button
+            android:id="@+id/answerB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="B. Lựa chọn B"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/blue"
+            android:onClick="onOptionClicked" />
+
+        <!-- Lựa chọn C (Button) -->
+        <Button
+            android:id="@+id/answerC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="C. Lựa chọn C"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/blue"
+            android:onClick="onOptionClicked" />
+
+        <!-- Lựa chọn D (Button) -->
+        <Button
+            android:id="@+id/answerD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="D. Lựa chọn D"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/blue"
+            android:onClick="onOptionClicked" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/speaker_icon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/audio"
+        android:contentDescription="Speaker"
+        android:layout_gravity="end|bottom"
+        android:layout_marginBottom="16dp"
+        android:layout_marginEnd="16dp" />
+</LinearLayout>

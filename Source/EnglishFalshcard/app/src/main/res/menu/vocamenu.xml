@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tatca"
+        android:title="Tất cả"/>
+    <item
+        android:id="@+id/chuahoc"
+        android:title="Chưa học"/>
+    <item
+        android:id="@+id/dahoc"
+        android:title="Đã học"/>
+    <item
+        android:id="@+id/dathuoc"
+        android:title="Đã thuộc"/>
+    <item
+        android:id="@+id/uuthich"
+        android:title="Ưu thích"/>
+</menu>

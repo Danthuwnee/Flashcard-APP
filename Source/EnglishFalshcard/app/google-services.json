@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187795305916",
+    "project_id": "mmy-project-flashcard",
+    "storage_bucket": "mmy-project-flashcard.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187795305916:android:fad1977bbe6de92142e7b9",
+        "android_client_info": {
+          "package_name": "com.example.englishfalshcard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGfP1xQDunUqhnbrIMC3ToGZhsJwWVayM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

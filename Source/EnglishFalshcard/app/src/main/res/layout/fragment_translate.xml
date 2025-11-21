@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <TextView
+        android:background="@drawable/head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:text="Công cụ dịch"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="28dp"
+        android:textStyle="bold"/>
+    <EditText
+        android:id="@+id/edit_text_source"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập văn bản"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:lines="4"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text" />
+    <!-- Ô nhập kết quả dịch -->
+    <EditText
+        android:id="@+id/ngonngusaudich"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kết quả dịch"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:lines="4"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"
+        android:focusable="false" />
+    <Button
+        android:id="@+id/button_transl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/blue"
+        android:text="Dịch"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

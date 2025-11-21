@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:targetApi="34">
+        <activity
+            android:name=".Ui.main.main.KetQuaHocNhapTu"
+            android:exported="false" />
+
+        <activity
+            android:name=".Ui.main.main.Settingflashcard"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.LearnFlashcard"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.HocNhapTu"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.CaiDatHocNhapTu"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.Vocaburalyacty"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.InfomationTopic"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.Folderacty"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.CreateFolder"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.main.main.CreateTopicActivity"
+            android:exported="false" />
+        <activity android:name=".Ui.main.main.Bangxephang">
+            <!-- Các cấu hình khác nếu cần -->
+        </activity>
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="default_channel" />
+
+        <activity android:name=".Ui.main.main.EditFolder" />
+        <activity
+            android:name=".Ui.main.main.TestActivity"
+            android:exported="false" />
+        <activity android:name=".Ui.main.main.settingtest" />
+        <activity android:name=".Ui.auth.LoginActivity" />
+        <activity android:name=".Ui.auth.SignupActivity" />
+        <activity android:name=".Ui.auth.ForgotPasswordActivity" />
+        <activity android:name=".Ui.auth.ChangepassActivity" />
+        <activity android:name=".Ui.main.fragments.Home_fragment" />
+        <activity android:name=".Ui.main.fragments.Library_fragment" />
+        <activity android:name=".Ui.settings.Setting" />
+        <activity android:name=".Ui.main.fragments.ProfileFragment" />
+        <activity android:name=".Ui.main.main.EditTopic" />
+        <activity
+            android:name=".Ui.main.main.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
